@@ -1,3 +1,4 @@
+```
 $ git clone git@github.com:dvl/pythonclub.github.io.git
 Cloning into 'pythonclub.github.io'...
 remote: Reusing existing pack: 256, done.
@@ -51,4 +52,4 @@ Writing objects: 100% (4/4), 672 bytes | 0 bytes/s, done.
 Total 4 (delta 2), reused 0 (delta 0)
 To git@github.com:dvl/pythonclub.github.io.git
    db80e60..0466a32  pelican -> pelican
-
+```

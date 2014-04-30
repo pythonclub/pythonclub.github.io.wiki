@@ -14,7 +14,7 @@
 
 ``git branch -va``
 
-*
+* 
 
 ``git checkout pelican``
 
@@ -22,6 +22,6 @@
 
 ``git merge upstream/pelican``
 
-*
+* 
 
 ``git push``

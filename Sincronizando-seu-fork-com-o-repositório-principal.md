@@ -1,4 +1,4 @@
-* Adicione um remote que aponte para o repositório principal com o comando
+* Adicione um remote que aponte para o repositório de origem com o comando:
 
 ``git remote add upstream https://github.com/pythonclub/pythonclub.github.io.git``
 
@@ -6,22 +6,24 @@
 
 ``git remote -v``
 
-* 
+* Com o comando abaixo baixe as alterações do remote ``upstream``
 
 ``git fetch upstream``
 
-* 
+* Você pode notar que os remotes não estão sincronizados.
 
 ``git branch -va``
 
-* 
+* Garanta que você está na branch ``pelican``
 
 ``git checkout pelican``
 
-* 
+* Faça o merge da branch ``pelican`` do ``upstream`` no seu repositório local.
 
 ``git merge upstream/pelican``
 
-* 
+* Envie para o Github
 
 ``git push``
+
+* E então inicie suas alterações.

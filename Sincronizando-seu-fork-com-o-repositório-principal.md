@@ -20,7 +20,7 @@
 
 * Faça o merge da branch ``pelican`` do ``upstream`` no seu repositório local.
 
-``git merge upstream/pelican``
+``git rebase upstream/pelican``
 
 * Envie para o Github
 
